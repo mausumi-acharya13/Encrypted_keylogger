@@ -1,4 +1,4 @@
-# Encrypted Keylogger (Python)
+# Encrypted Keylogger using Python
 
 This project is a Python-based encrypted keylogger that captures keyboard inputs and stores them securely using Fernet encryption.
 
